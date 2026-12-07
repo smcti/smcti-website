@@ -1,5 +1,18 @@
 [
-   {
+  
+  {
+    "id": "EPEC_2026",
+    "image": "/assets/images/news/EPEC_detalhamento (2).jpg",
+    "title": "Pato Branco compartilha experiências em Cidades Inteligentes no 52º EPEC – CREA-PR",
+    "description": "A Secretaria Municipal de Ciência, Tecnologia e Inovação de Pato Branco participou, em 4 de dezembro, da Oficina Técnica de Cidades Inteligentes durante o 52º EPEC, promovido pelo CREA-PR em Foz do Iguaçu.",
+    "datePosted": "07/12/2026",
+    "partner": "Secretaria Municipal de Ciência, Tecnologia e Inovação",
+    "isNotOpen": false,
+    "link": "/noticias/EPEC_2026",
+    "category": "Inovação"
+  },
+
+  {
     "id": "ERA_IA",
     "image": "/assets/images/news/foto_capa_ERAIA.jpeg",
     "title": "Pato Branco é selecionado para o programa Governos na Era da IA",

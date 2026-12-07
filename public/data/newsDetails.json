@@ -1,5 +1,38 @@
 [
     {
+    "id": "EPEC_2026",
+    "type": "image",
+    "src": "/assets/images/news/.jpg",
+    "alt": "Pato Branco compartilha experiências em Cidades Inteligentes no 52º EPEC – CREA-PR",
+    "style": {
+        "display": "flex",
+        "width": "100%",
+        "height": "auto",
+        "flexShrink": 0,
+        "objectFit": "contain"
+    },
+    "title": "Pato Branco compartilha experiências em Cidades Inteligentes no 52º EPEC – CREA-PR",
+    "description": "A Secretaria Municipal de Ciência, Tecnologia e Inovação de Pato Branco participou, em 4 de dezembro, da Oficina Técnica de Cidades Inteligentes durante o 52º EPEC, promovido pelo CREA-PR em Foz do Iguaçu.",
+    "partner": "Secretaria Municipal de Ciência, Tecnologia e Inovação",
+    "datePosted": "12 de Dezembro de 2026",
+    "content": [
+        "A Secretaria Municipal de Ciência, Tecnologia e Inovação de Pato Branco, representada pela secretária Rosiclei Caldato Dalagnol, participou, no dia 4 de dezembro, do 52º Encontro Paranaense de Entidades de Classe (EPEC), promovido pelo CREA-PR, em Foz do Iguaçu.",
+        "Integrando a programação da Oficina Técnica de Cidades Inteligentes, a secretária apresentou o case de Pato Branco, abordando políticas públicas, iniciativas estratégicas e a atuação do município na consolidação de um ecossistema de inovação e na modernização da gestão pública.",
+        "A participação em espaços de relevância técnica e institucional fortalece a articulação interinstitucional, o intercâmbio de boas práticas e o posicionamento de Pato Branco como referência em ciência, tecnologia e inovação.",
+        "A Secretaria agradece ao CREA-PR pelo convite e reafirma seu compromisso com a construção de políticas públicas orientadas à inovação, ao desenvolvimento sustentável e à geração de valor público."
+    ],
+    "images": [
+        "/assets/images/news/EPEC_detalhamento.jpg",
+        "",
+        "/assets/images/news/EPEC_detalhamento(3).jpg"
+    ],
+    "gallery": [
+        "",
+        ""
+    ]
+    },
+
+    {
     "id": "ERA_IA",
     "type": "image",
     "src": "/assets/images/news/detalhado_ERAIA.jpeg",
