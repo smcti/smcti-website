@@ -1,5 +1,17 @@
 [
-    {
+   {
+    "id": "ERA_IA",
+    "image": "/assets/images/news/foto_capa_ERAIA.jpeg",
+    "title": "Pato Branco é selecionado para o programa Governos na Era da IA",
+    "description": "A Prefeitura de Pato Branco está entre os 150 municípios selecionados para a primeira turma (2027) do programa Governos na Era da Inteligência Artificial, da RIL Brasil em parceria com a Enap e apoio do Google.org.",
+    "datePosted": "07/12/2026",
+    "partner": "Secretaria Municipal de Ciência, Tecnologia e Inovação",
+    "isNotOpen": false,
+    "link": "/noticias/ERA_IA",
+    "category": "Inovação"
+  },
+
+  {
     "id": "patotech_abre_curso",
     "image": "/assets/images/news/Cursos_patotech_news.jpeg",
     "title": "PatoTech abre programação de cursos gratuitos para novembro e dezembro no Parque Tecnológico",
